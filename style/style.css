@@ -1,0 +1,274 @@
+@import url('https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&family=Afacad:ital,wght@0,400..700;1,400..700&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Special+Gothic:wght@400..700&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+
+.b{ 
+    background-color: #000000;
+    background-image: url(https://images.pexels.com/photos/8022861/pexels-photo-8022861.jpeg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; 
+    height: 70vh;
+}
+.logo{
+    height: 70px;
+    padding: 5px 5px;
+}
+
+.container{
+    height: 80px;
+    width: 60%;
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    padding-top: 10px;
+}
+.container ul li{
+    list-style: none;
+    padding: 28px 15px;
+}
+.container ul li a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+}
+
+.container ul button{
+     background-color: #6F00FF;
+    border: 2px solid ;
+    border-radius: 13px ;
+    padding:6px 10px;
+    padding-top: 10px;
+}
+.container ul button a{
+    color: #000000;
+    font-weight: 600;
+    font-family: sans-serif;
+    list-style: none;
+    text-decoration: none;
+  
+} 
+.container ul li a:hover{
+    color: rgb(118, 19, 175);
+    transition: 0.5s;
+
+}
+.container ul button:hover{
+    background-color: #7a29e4;
+    font-weight: 700;
+    transition: 0.5s;
+}
+.container ul button a:hover{
+    font-weight: 700;
+
+}
+
+.content{
+    align-items: center;
+    margin: 180px;
+}
+.content .Name1{
+    font-size: 80px;
+    font-weight: 900;
+    font-family: "Inter", sans-serif;
+    color: #6F00FF;
+}
+.content .title1{
+    font-size: 30px;
+    font-weight: 700;
+    color: #FFF1F1;
+
+}
+.main_button button{
+    color: black;
+    background-color: #6F00FF;
+    font-weight: 600;
+    font-size: 20px;
+    padding: 8px 12px;
+    border: 2px solid #6F00FF;
+    border-radius: 10px 10px;
+}
+.main_button button:hover{
+    background-color: #7a29e4;
+    transition: 0.5s;
+}
+
+.main1 .title2{
+    padding-left: 150px;
+    padding-top: 170px;
+    font-size: 60px;
+    font-weight: 900;
+    font-family: "Inter", sans-serif;
+    color: #6F00FF;
+
+}
+
+.main1 .pargraph{
+    padding-left: 120px;
+    font-family: 400;
+    font-size: 15px;
+    margin: 30px;
+    color:#FFF1F1 ;
+    font-family: "Inter", sans-serif;
+}
+.picture{
+    height: 900px;
+    
+}
+
+
+.title3{
+    padding-left: 150px;
+    font-size: 60px;
+    font-weight: 900;
+    font-family: "Inter", sans-serif;
+    color: #6F00FF;
+}
+ .logoo{
+    height: 70px;
+    padding: 2px 70px;
+    
+}
+.title4{
+
+    color: #FFF1F1;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+}
+
+
+.item-slide img {
+  width: 100px;
+  margin: 10px 40px 0px 40px ;
+  
+}
+.slide {
+  margin: 60px 0;
+ white-space: nowrap;
+ overflow: hidden; 
+}
+
+.item-slide {
+display: inline-block;
+animation: 0s slide infinite linear;
+  
+}
+@keyframes slide {
+  from { transform: translateX(0); }
+
+  to { transform: translateX(-100%); }
+}
+
+
+.icons_section{
+    padding-left: 100px;
+}
+
+.icons_section button{
+    background-color: #6F00FF;
+    color: white;
+    border: 0px solid #6F00FF;
+    padding: 10px 10px;
+    border-radius: 15px 15px ;
+    
+    
+}
+.icons_section button:hover{
+    background-color: #6F00FF;
+    transition: 0.4s;
+    color: black;
+}
+
+
+.titel4 h2{
+     padding-top: 100px;
+     font-size: 60px;
+    font-weight: 900;
+}
+
+.title5{
+     padding-left: 150px;
+    font-size: 30px;
+    font-weight: 900;
+    font-family: "Inter", sans-serif;
+    color: #4f139e;
+}
+   
+.personal_section svg{
+  color: #4f139e ;
+}
+
+.personal_section h3{
+    color: white;
+
+}
+
+
+.card-body{
+    background-color: rgb(0, 0, 0);
+    box-shadow: 10px  #6F00FF;
+}
+.button_projct{
+    width: 30%;
+    margin: auto;
+}
+
+.button_projct a {
+
+    background-color: #6F00FF;
+    text-decoration: none;
+    color: black;
+    
+}
+
+.button_projct button{
+    width: 40;
+    background-color: #6F00FF;
+    border: 2px solid #6F00FF;
+    border-radius: 5px 5px;
+    padding: 7px;
+}
+
+.card1{
+    
+    border: 2px solid  #000000;
+}
+.formoo{
+    background-color: #5b0cc2;
+}
+.last_logo{
+    height: 600px;
+  
+}
+
+.button_section button{
+    border: 2px solid #7a29e4 ;
+    background-color: #7a29e4 ;
+}
+.button_section button:hover{
+    background-color: #2d095c;
+}
+.titre{
+     padding-left: 150px;
+     padding-top: 10px;
+    font-size: 15px;
+    font-weight: 300;
+    font-family: "Inter", sans-serif;
+    color: #6b6b6b;
+
+}
+
+.logo_footer{
+    height: 40px;
+    margin: 5px;
+}
+.line{
+    height: 40px;
+    border-top: 2px solid  #7a29e4;
+}
+
